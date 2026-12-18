@@ -152,18 +152,20 @@ Macros</h2></td></tr>
 <tr class="separator:a62b591249738911fd8dca5b95ac15fea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab99b7a8cbd72906b97d97134e520c936"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#ab99b7a8cbd72906b97d97134e520c936">ELF_TEMP_BEGIN</a>&#160;&#160;&#160;((void *)0x88000000)</td></tr>
 <tr class="separator:ab99b7a8cbd72906b97d97134e520c936"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac7a00207f931c5dc44d2456cd8729002"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#ac7a00207f931c5dc44d2456cd8729002">ELF_MAX_SIZE</a>&#160;&#160;&#160;0x03000000</td></tr>
+<tr class="memitem:ac7a00207f931c5dc44d2456cd8729002"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#ac7a00207f931c5dc44d2456cd8729002">ELF_MAX_SIZE</a>&#160;&#160;&#160;0x05FE0000</td></tr>
 <tr class="separator:ac7a00207f931c5dc44d2456cd8729002"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acfc0034a0d6273a3bcfd5e07b8894131"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#acfc0034a0d6273a3bcfd5e07b8894131">ELF_DATA_RELOC_START</a>&#160;&#160;&#160;((void *)0x8B000000)</td></tr>
+<tr class="memitem:acfc0034a0d6273a3bcfd5e07b8894131"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#acfc0034a0d6273a3bcfd5e07b8894131">ELF_DATA_RELOC_START</a>&#160;&#160;&#160;((void *)0x8DFE0000)</td></tr>
 <tr class="separator:acfc0034a0d6273a3bcfd5e07b8894131"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1f1d100b4a56a59825fdc154c0c4e80a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#a1f1d100b4a56a59825fdc154c0c4e80a">ELF_ARGV_BEGIN</a>&#160;&#160;&#160;((void *)0x8E000000)</td></tr>
+<tr class="memitem:a1f1d100b4a56a59825fdc154c0c4e80a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#a1f1d100b4a56a59825fdc154c0c4e80a">ELF_ARGV_BEGIN</a>&#160;&#160;&#160;((void *)0x93FC0000)</td></tr>
 <tr class="separator:a1f1d100b4a56a59825fdc154c0c4e80a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a36bbbd0c08ecb2169cbf9d58f2609161"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#a36bbbd0c08ecb2169cbf9d58f2609161">ELF_GET_RELOCATED</a>(x)&#160;&#160;&#160;  (<a class="el" href="elf_8c.html#ab6cb06213a759c16f4f715178969a77b">ELF_CODE_RELOC_START</a> + ((<a class="el" href="lib__types_8h.html#a4089fb16419d359081465355db05f846">unsigned</a> long)(x) - (<a class="el" href="lib__types_8h.html#a4089fb16419d359081465355db05f846">unsigned</a> long)<a class="el" href="elf_8c.html#af2c800ae758ee3e17205144f67f51a23">elfldr_start</a>))</td></tr>
 <tr class="separator:a36bbbd0c08ecb2169cbf9d58f2609161"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a17505925a87ac36d145c24fcb1268f7a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#a17505925a87ac36d145c24fcb1268f7a">ELF_GET_RELOCATED_REAL</a>(x)&#160;&#160;&#160;(void*)((<a class="el" href="libfdt__env_8h.html#a8f005b1afca8f656be4db58a78990b03">uint64_t</a>)<a class="el" href="elf_8c.html#a36bbbd0c08ecb2169cbf9d58f2609161">ELF_GET_RELOCATED</a>(x) &amp; 0x1FFFFFFF)</td></tr>
 <tr class="separator:a17505925a87ac36d145c24fcb1268f7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa3ea57d3d539b6618daaaaf7af4bec80"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#aa3ea57d3d539b6618daaaaf7af4bec80">ELF_DEBUG</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memitem:aa3ea57d3d539b6618daaaaf7af4bec80"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#aa3ea57d3d539b6618daaaaf7af4bec80">ELF_DEBUG</a>&#160;&#160;&#160;0</td></tr>
 <tr class="separator:aa3ea57d3d539b6618daaaaf7af4bec80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60db62ad440865d702eb3afc1b74dd78"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#a60db62ad440865d702eb3afc1b74dd78">elf_debug_printf</a>(...)</td></tr>
+<tr class="separator:a60db62ad440865d702eb3afc1b74dd78"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0095c1e0ae26941efea12c77f2232f2f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="elf_8c.html#a0095c1e0ae26941efea12c77f2232f2f">LINESIZE</a>&#160;&#160;&#160;128</td></tr>
 <tr class="separator:a0095c1e0ae26941efea12c77f2232f2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -221,7 +223,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define ELF_ARGV_BEGIN&#160;&#160;&#160;((void *)0x8E000000)</td>
+          <td class="memname">#define ELF_ARGV_BEGIN&#160;&#160;&#160;((void *)0x93FC0000)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -285,7 +287,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define ELF_DATA_RELOC_START&#160;&#160;&#160;((void *)0x8B000000)</td>
+          <td class="memname">#define ELF_DATA_RELOC_START&#160;&#160;&#160;((void *)0x8DFE0000)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -301,12 +303,32 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define ELF_DEBUG&#160;&#160;&#160;1</td>
+          <td class="memname">#define ELF_DEBUG&#160;&#160;&#160;0</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00051">51</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+
+</div>
+</div>
+<a id="a60db62ad440865d702eb3afc1b74dd78" name="a60db62ad440865d702eb3afc1b74dd78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60db62ad440865d702eb3afc1b74dd78">&#9670;&#160;</a></span>elf_debug_printf</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define elf_debug_printf</td>
+          <td>(</td>
+          <td class="paramtype">&#160;</td>
+          <td class="paramname"><em>...</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00055">55</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -389,7 +411,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define ELF_MAX_SIZE&#160;&#160;&#160;0x03000000</td>
+          <td class="memname">#define ELF_MAX_SIZE&#160;&#160;&#160;0x05FE0000</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -458,7 +480,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00109">109</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00114">114</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -495,7 +517,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00285">285</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00300">300</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -515,7 +537,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00253">253</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00268">268</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -535,7 +557,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00269">269</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00284">284</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -628,7 +650,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00434">434</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00465">465</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -658,7 +680,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00367">367</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00398">398</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -700,7 +722,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00457">457</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00488">488</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -730,7 +752,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00301">301</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00316">316</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -760,7 +782,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00640">640</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00670">670</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -790,7 +812,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00602">602</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00632">632</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -820,7 +842,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00618">618</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00648">648</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -840,7 +862,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00632">632</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00662">662</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -920,7 +942,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00056">56</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00061">61</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
@@ -958,7 +980,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00056">56</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
+<p class="definition">Definition at line <a class="el" href="elf_8c_source.html#l00061">61</a> of file <a class="el" href="elf_8c_source.html">elf.c</a>.</p>
 
 </div>
 </div>
